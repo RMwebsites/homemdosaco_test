@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://rmwebsites.github.io/homemdosaco_test/">
 <meta property="og:title" content="Oficina O Homem do Saco">
 <meta property="og:description" content="Edições, cartazes e coisas impressas em serigrafia e tipografia. Lisboa.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1595142571206-88f8c64a9845?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta property="og:image" content="https://images.unsplash.com/photo-1699662585297-8bcb021fd94c?auto=format&fit=crop&w=1200&h=630&q=80">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,7 +37,7 @@
  ],
  "@context": "https://schema.org",
  "url": "https://rmwebsites.github.io/homemdosaco_test/",
- "image": "https://images.unsplash.com/photo-1595142571206-88f8c64a9845?auto=format&fit=crop&w=1200&h=630&q=80"
+ "image": "https://images.unsplash.com/photo-1699662585297-8bcb021fd94c?auto=format&fit=crop&w=1200&h=630&q=80"
 }
 </script>
 <!-- /SEO -->
@@ -64,17 +64,18 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .menu a{position:relative}.menu a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}.menu a:hover::after{transform:scaleX(1)}
 .status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
 .dot{width:9px;height:9px;border-radius:50%;background:#9a9a9a;flex:none}.dot.open{background:#1F9D55}
-[data-intro-lines] .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}[data-intro-lines] .ln>span{display:inline-block}
+[data-intro-lines] .ln{display:block;overflow:hidden;padding:.22em .04em .12em 0;margin:-.22em -.04em -.12em 0}[data-intro-lines] .ln>span{display:inline-block}
 .m [data-intro]{opacity:0}.m [data-intro-lines] .ln>span{transform:translateY(112%)}.m [data-unveil]{clip-path:inset(100% 0 0 0)}
-[data-words] .w{transition:opacity .4s}.js [data-words] .w{opacity:.22}.js [data-words] .w.on{opacity:1}
+[data-words] .w{transition:opacity .4s}.js [data-words] .w{opacity:.38}.js [data-words] .w.on{opacity:1}
 .hours table{width:100%;border-collapse:collapse}.hours td{padding:13px 0;border-bottom:1px solid var(--rule)}
 .hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}.hours tr.today td{font-weight:800;color:var(--today,var(--primary))}
 .map{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--map-bg,#ddd)}.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ph{background:rgba(255,214,0,.28);outline:1px dashed currentColor;outline-offset:1px;padding:0 .25em;border-radius:3px;font-style:normal}
 footer{padding:28px 0 36px;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .callbar{display:none}
+.ar{display:inline-block;width:.72em;height:.72em;flex:none;background:currentColor;-webkit-mask:var(--ar) center/contain no-repeat;mask:var(--ar) center/contain no-repeat;--ar:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.8'%3E%3Cpath d='M2 10 10 2M3.5 2H10v6.5'/%3E%3C/svg%3E")}
 @media (max-width:1024px){.menu{display:none}}
-@media (max-width:640px){.nav .status{display:none}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;border-radius:999px;background:var(--callbar,#111);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}.callbar a{flex:1;min-height:46px;border-radius:999px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}.callbar .c1{background:var(--callbar-1,var(--primary));color:var(--callbar-1-ink,#fff)}footer{padding-bottom:100px}}
+@media (max-width:640px){.hours td:last-child{white-space:nowrap}.actions .btn,.vbtns .btn{padding:0 14px;font-size:15px}.actions,.vbtns{gap:10px}.nav .status{display:none}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;border-radius:var(--cb-r,999px);background:var(--callbar,#111);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}.callbar a{flex:1;min-height:46px;border-radius:calc(var(--cb-r,999px) - 5px);display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}.callbar .c1{background:var(--callbar-1,var(--primary));color:var(--callbar-1-ink,#fff)}footer{padding-bottom:100px}}
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}}
 
 
@@ -99,25 +100,28 @@ section{position:relative}.ph{white-space:nowrap}.pad{padding:clamp(72px,9vw,124
 @media (max-width:640px){.nav .wrap{height:64px;gap:12px}footer{padding-bottom:110px!important}}
 
 :root{--red:#E5173F;--blue:#1B3BB3;--yel:#FFD500;--bg:#fff;--ink:#14142B;--rule:#D5D5DE;--primary:#1B3BB3;--today:#1B3BB3;--nav-bg:#fff;
---disp:"Alfa Slab One",Rockwell,serif;--sans:"Chivo",system-ui,sans-serif;--dw:400;--dls:-.01em;--radius-btn:0px;--callbar:#14142B;--callbar-1:#1B3BB3}
+--disp:"Alfa Slab One",Rockwell,serif;--sans:"Chivo",system-ui,sans-serif;--dw:400;--dls:-.015em;--radius-btn:0px;--callbar:#14142B;--callbar-1:#1B3BB3;--cb-r:0px}
 .brand{font:400 20px/1 var(--disp)}
-.hero{padding:clamp(20px,3vw,40px) 0 clamp(56px,7vw,96px)}
-.sheet{position:relative;border:1.5px solid var(--ink);padding:clamp(28px,4.4vw,68px);overflow:hidden;isolation:isolate}
-.sheet .reg{position:absolute;width:26px;height:26px}.reg path,.reg circle{fill:none;stroke:var(--ink);stroke-width:1.5}
-.poster{position:relative;font:400 clamp(52px,14.2vw,218px)/.86 var(--disp);letter-spacing:-.02em;text-transform:uppercase}
-.poster .l{transition:opacity .35s,transform .6s var(--ease)}
-.poster .r{color:var(--red);mix-blend-mode:multiply}.poster .b{position:absolute;inset:0;color:var(--blue);transform:translate(.055em,.045em);mix-blend-mode:multiply}
-.sun{position:absolute;right:-4%;top:-16%;width:52%;aspect-ratio:1;border-radius:50%;background:var(--yel);mix-blend-mode:multiply;transition:opacity .35s;z-index:-1}
-.sheet.no-r .r,.sheet.no-b .b,.sheet.no-y .sun{opacity:0}
-.under{display:flex;justify-content:space-between;gap:28px;align-items:end;flex-wrap:wrap;margin-top:30px}.under p{font-size:21px;max-width:40ch}
-.inks{display:flex;gap:8px;flex-wrap:wrap}.inks button{min-height:48px;padding:0 18px;border:1.5px solid var(--ink);font-weight:700;display:flex;gap:10px;align-items:center}.inks i{width:18px;height:18px;border-radius:50%;background:var(--c);border:1.5px solid var(--ink)}.inks button[aria-pressed=false] i{background:transparent}.inks button[aria-pressed=false]{color:#55556B}
-.btn-b{background:var(--blue);color:#fff}.btn-b:hover{background:var(--ink)}.btn-l{border:1.5px solid var(--ink)}.btn-l:hover{background:var(--ink);color:#fff}
-.tec{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
-.tec article{padding:clamp(28px,4vw,60px) max(var(--g),calc((100vw - 1240px)/2 + var(--g)))}.tec article:first-child{border-right:1.5px solid var(--ink);padding-right:clamp(24px,4vw,60px)}.tec article:last-child{padding-left:clamp(24px,4vw,60px)}
-.tec .ph-img{aspect-ratio:4/3;margin-bottom:26px}.tec h2{font:400 clamp(32px,4.2vw,58px)/1 var(--disp)}.tec p{margin-top:14px;max-width:44ch}
-.ed{background:var(--yel)}.ed .n{font:400 clamp(120px,25vw,380px)/.78 var(--disp);color:var(--red);mix-blend-mode:multiply;letter-spacing:-.05em}.ed p{font-size:20px;margin-top:16px;max-width:42ch}
-.sines{background:var(--blue);color:#fff}.sines .ph-img{aspect-ratio:4/3}.sines p{font-size:20px;margin-top:18px}
-@media (max-width:900px){.tec{grid-template-columns:1fr}.tec article,.tec article:first-child,.tec article:last-child{padding:36px var(--g);border-right:0}.tec article:first-child{border-bottom:1.5px solid var(--ink)}}
+/* hero: the whole screen is the sheet */
+.hero{position:relative;overflow:hidden;isolation:isolate;min-height:min(calc(100svh - 72px),820px);display:flex;align-items:center;padding:clamp(34px,4vw,60px) 0}.hero .reg{position:absolute;width:30px;height:30px;z-index:2}.reg path,.reg circle{fill:none;stroke:var(--ink);stroke-width:1.5}
+.poster{position:relative;font:400 clamp(52px,16vw,197px)/.84 var(--disp);letter-spacing:-.025em;text-transform:uppercase;white-space:nowrap}.poster .l{display:block;transition:opacity .35s}
+.poster .r{color:var(--red);mix-blend-mode:multiply}.poster .b{position:absolute;inset:0;color:var(--blue);transform:translate(.05em,.042em);mix-blend-mode:multiply}
+.sun{position:absolute;right:-6vw;top:-9vw;width:min(58vw,900px);aspect-ratio:1;border-radius:50%;background:var(--yel);transition:opacity .35s;z-index:-1}
+.no-r .r,.no-b .b,.no-y .sun{opacity:0}.m .poster .l,.m .sun{clip-path:inset(0 0 100% 0)}
+.under{display:flex;justify-content:space-between;gap:26px;align-items:end;flex-wrap:wrap;margin-top:clamp(28px,3.4vw,52px)}.under p{font-size:21px;max-width:40ch;font-weight:500}
+.inks{display:flex;gap:8px;flex-wrap:wrap}.inks button{min-height:50px;padding:0 18px;border:2px solid var(--ink);background:#fff;font-weight:700;display:flex;gap:10px;align-items:center}.inks i{width:20px;height:20px;border-radius:50%;background:var(--c);border:1.5px solid var(--ink)}.inks button[aria-pressed=false] i{background:transparent}.inks button[aria-pressed=false]{color:#55556B}
+.btn-b{background:var(--blue);color:#fff}.btn-b:hover{background:var(--ink)}.btn-l{border:2px solid var(--ink)}.btn-l:hover{background:var(--ink);color:#fff}
+/* técnicas */
+.tec{display:grid;grid-template-columns:1fr 1fr;color:#fff}.tec article{background:var(--red)}.tec article+article{background:var(--blue)}.tec .ph-img{height:clamp(280px,38vw,580px)}.tec .c{padding:clamp(28px,3.4vw,52px) clamp(20px,4vw,64px) clamp(48px,5.4vw,84px)}.tec article:first-child .c{padding-left:max(var(--g),calc((100vw - 1240px)/2 + var(--g)))}.tec h2{font:400 clamp(38px,5.6vw,86px)/1 var(--disp);letter-spacing:-.02em}.tec p{margin-top:14px;max-width:40ch;font-size:20px;font-weight:500}
+/* 44 copies */
+.ed{background:var(--yel)}.ed .g{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(28px,5vw,80px);align-items:center}.ed .h2{font-size:clamp(38px,4.6vw,72px)}.ed .h2 b{display:block;font-weight:400;font-size:clamp(170px,24vw,370px);line-height:.8;letter-spacing:-.05em;color:var(--red);mix-blend-mode:multiply;margin:0 0 .06em -.03em}.ed p{font-size:21px;margin-top:18px;max-width:38ch;font-weight:500}
+.run{display:grid;grid-template-columns:repeat(11,1fr);gap:clamp(4px,.6vw,9px)}.run i{aspect-ratio:3/4.1;background:#fff;display:grid;place-items:center;font:400 clamp(11px,1.5vw,22px)/1 var(--disp);color:var(--red);box-shadow:2px 2px 0 rgba(20,20,43,.18)}.run i:nth-child(3n+2){color:var(--blue)}
+/* sines */
+.sines{display:grid;grid-template-columns:1fr 1.1fr;background:var(--ink);color:#fff}.sines .tx{padding:clamp(56px,7vw,112px) clamp(24px,5vw,80px) clamp(56px,7vw,112px) max(var(--g),calc((100vw - 1240px)/2 + var(--g)));align-self:center}.sines .h2{font-size:clamp(42px,5.8vw,90px)}.sines p{font-size:20px;margin-top:20px;max-width:44ch}.sines .ph-img{min-height:clamp(360px,42vw,640px);position:relative}.sines img{position:absolute;inset:0}
+.visit .lead{font-size:clamp(22px,2vw,28px);line-height:1.4;font-weight:500}
+.visit .hours{font-size:19px}@media (min-width:901px){.visit .g{grid-template-rows:auto auto 1fr;row-gap:26px}.visit .g>.reveal:last-child{display:contents}.visit address{grid-column:1;grid-row:2}.visit .g .actions{grid-column:1;grid-row:3;margin:0;align-self:start}.visit .map{grid-column:2;grid-row:1/4;aspect-ratio:auto;min-height:440px}}
+@media (max-width:900px){.tec,.ed .g,.sines{grid-template-columns:1fr}.tec .c,.tec article:first-child .c{padding:26px var(--g) 48px}.tec .ph-img{height:66vw}.sines .tx{padding:56px var(--g) 40px}}
+@media (max-width:640px){.hero{align-items:flex-start;min-height:0;padding:44px 0 40px}.poster{font-size:19.2vw;white-space:normal;line-height:.86}.sun{width:104vw;right:-30vw;top:-18vw}.hero .reg{width:22px;height:22px}.inks{flex-wrap:nowrap;gap:6px}.inks button{padding:0 10px;font-size:14px;gap:7px}.inks i{width:16px;height:16px}}
 
 
 /* ===== perf (60fps): no live backdrop blur on sticky/fixed bars; only transform/opacity animate ===== */
@@ -126,26 +130,31 @@ section{position:relative}.ph{white-space:nowrap}.pad{padding:clamp(72px,9vw,124
 </head>
 <body>
 <a class="skip" href="#main">Saltar para o conteúdo</a>
-<header class="nav" data-nav><div class="wrap"><a href="#top" class="brand">O Homem do Saco</a><nav class="menu" aria-label="Secções"><a href="#tecnicas">Técnicas</a><a href="#edicoes">Edições</a><a href="#visitar">Oficina</a></nav><div class="right"><a class="ilink" href="https://www.instagram.com/oficinaohomemdosaco/" target="_blank" rel="noopener">Instagram ↗</a></div></div></header>
+<header class="nav" data-nav><div class="wrap"><a href="#top" class="brand">O Homem do Saco</a><nav class="menu" aria-label="Secções"><a href="#tecnicas">Técnicas</a><a href="#edicoes">Edições</a><a href="#visitar">Oficina</a></nav><div class="right"><a class="ilink" href="https://www.instagram.com/oficinaohomemdosaco/" target="_blank" rel="noopener">Instagram <i class=ar></i></a></div></div></header>
 <main id="main"><div id="top"></div>
-<section class="hero"><div class="wrap"><div class="sheet" id="folha"><svg class="reg" style="left:10px;top:10px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><svg class="reg" style="right:10px;top:10px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><svg class="reg" style="left:10px;bottom:10px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><svg class="reg" style="right:10px;bottom:10px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><div class="sun" aria-hidden="true"></div>
-<h1 class="poster" data-intro aria-label="O Homem do Saco"><span class="l r" style="display:block" aria-hidden="true">O Homem<br>do Saco</span><span class="l b" aria-hidden="true">O Homem<br>do Saco</span></h1>
+<section class="hero" id="folha"><svg class="reg" style="left:12px;top:12px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><svg class="reg" style="right:12px;top:12px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><svg class="reg" style="left:12px;bottom:12px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><svg class="reg" style="right:12px;bottom:12px" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="7"/><path d="M13 0V26M0 13H26"/></svg><div class="sun" aria-hidden="true"></div><div class="wrap" style="width:100%">
+<h1 class="poster" aria-label="O Homem do Saco"><span class="l r" aria-hidden="true">O Homem<br>do Saco</span><span class="l b" aria-hidden="true">O Homem<br>do Saco</span></h1>
 <div class="under"><p data-intro>Oficina de edições, cartazes e coisas impressas em serigrafia e tipografia. Largo do Carmo, Lisboa.</p>
-<div class="inks" data-intro role="group" aria-label="Tintas do cartaz"><button aria-pressed="true" data-ink="r" style="--c:var(--red)"><i></i>Vermelho</button><button aria-pressed="true" data-ink="b" style="--c:var(--blue)"><i></i>Azul</button><button aria-pressed="true" data-ink="y" style="--c:var(--yel)"><i></i>Amarelo</button></div></div></div></div></section>
-<div class="tec" id="tecnicas"><article><div class="ph-img reveal"><img width="1000" height="750" src="https://images.unsplash.com/photo-1595142571206-88f8c64a9845?auto=format&fit=crop&w=1000&h=750&q=75" alt="Rolo de tinta a passar sobre letras de tipografia" loading="lazy" decoding="async"></div><h2 class="reveal">Tipografia</h2><p class="reveal">Caracteres móveis compostos à mão e impressos em prensa. Cada folha passa uma a uma.</p></article>
-<article><div class="ph-img reveal"><img width="1000" height="750" src="https://images.unsplash.com/photo-1586939735437-d61392bd039b?auto=format&fit=crop&w=1000&h=750&q=75" alt="Impressão manual em serigrafia, com raclete e quadro" loading="lazy" decoding="async"></div><h2 class="reveal">Serigrafia</h2><p class="reveal">Impressão manual com quadro e raclete, uma cor de cada vez, como no cartaz lá em cima.</p></article></div>
-<section class="ed pad" id="edicoes"><div class="wrap two"><div class="n reveal" aria-hidden="true">44</div><div class="reveal"><h2 class="h2">Edições</h2><p>Tiragens pequenas, controladas do papel à impressão.</p><p>Um cartaz com dois versos de Emily Dickinson, por exemplo, saiu em 44 exemplares numerados e assinados.</p><div class="actions" style="margin-top:26px"><a class="btn btn-l" href="https://www.instagram.com/oficinaohomemdosaco/" target="_blank" rel="noopener">Ver edições no Instagram ↗</a></div></div></div></section>
-<section class="sines pad"><div class="wrap two"><div class="reveal"><h2 class="h2">Cartazes para Sines</h2><p>O coletivo imprime séries de cartazes para o Festival Músicas do Mundo, em Sines, e leva a oficina a feiras de edição independente, como as do Mercado de Santa Clara.</p></div><div class="ph-img reveal"><img width="1000" height="750" src="https://images.unsplash.com/photo-1777751006387-558bdf78a02e?auto=format&fit=crop&w=1000&h=750&q=75" alt="Folha impressa a cores sobre uma prensa antiga" loading="lazy" decoding="async"></div></div></section>
+<div class="inks" data-intro role="group" aria-label="Tintas do cartaz"><button aria-pressed="true" data-ink="y" style="--c:var(--yel)"><i></i>Amarelo</button><button aria-pressed="true" data-ink="r" style="--c:var(--red)"><i></i>Vermelho</button><button aria-pressed="true" data-ink="b" style="--c:var(--blue)"><i></i>Azul</button></div></div></div></section>
+<div class="tec" id="tecnicas"><article><div class="ph-img"><img width="1200" height="860" src="https://images.unsplash.com/photo-1699662585297-8bcb021fd94c?auto=format&fit=crop&w=1200&h=860&q=75" alt="Letras de madeira para impressão tipográfica" loading="lazy" decoding="async"></div><div class="c"><h2>Tipografia</h2><p>Caracteres móveis compostos à mão e impressos em prensa. Cada folha passa uma a uma.</p></div></article>
+<article><div class="ph-img"><img width="1200" height="860" src="https://images.unsplash.com/photo-1586939735437-d61392bd039b?auto=format&fit=crop&w=1200&h=860&q=75" alt="Impressão manual em serigrafia, com raclete e quadro" loading="lazy" decoding="async"></div><div class="c"><h2>Serigrafia</h2><p>Impressão manual com quadro e raclete. O cartaz lá em cima leva três tintas, uma de cada vez.</p></div></article></div>
+<section class="ed pad" id="edicoes"><div class="wrap g"><div><h2 class="h2"><b>44</b> exemplares</h2><p>Foi a tiragem de um cartaz com dois versos de Emily Dickinson, numerado e assinado.</p><p>As edições são pequenas e controladas do papel à impressão.</p><div class="actions" style="margin-top:26px"><a class="btn btn-l" href="https://www.instagram.com/oficinaohomemdosaco/" target="_blank" rel="noopener">Ver edições no Instagram <i class=ar></i></a></div></div><div class="run" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i><i>32</i><i>33</i><i>34</i><i>35</i><i>36</i><i>37</i><i>38</i><i>39</i><i>40</i><i>41</i><i>42</i><i>43</i><i>44</i></div></div></section>
+<section class="sines"><div class="tx"><h2 class="h2">Cartazes para Sines</h2><p>O coletivo imprime séries de cartazes para o Festival Músicas do Mundo, em Sines, e leva a oficina a feiras de edição independente, como as do Mercado de Santa Clara.</p></div><div class="ph-img"><img width="1200" height="900" src="https://images.unsplash.com/photo-1699662585318-f4afd86c9ca3?auto=format&fit=crop&w=1200&h=900&q=75" alt="Composição tipográfica de um cartaz, em letras de madeira" loading="lazy" decoding="async"></div></section>
 <section class="visit pad " id="visitar"><div class="wrap"><h2 class="h2 reveal">Oficina</h2>
-<div class="g"><div class="hours reveal"><p class="lead">Ligue antes de passar, para confirmar se a oficina está aberta.</p><p class="note">Horário de visita: <span class="ph">[A CONFIRMAR]</span></p></div><div class="reveal"><address><b>Largo do Carmo, 23</b>1200-092 Lisboa · Chiado</address><div class="actions"><a class="btn btn-b" href="tel:+351917965368">Ligar 917 965 368</a><a class="btn btn-l" href="https://www.instagram.com/oficinaohomemdosaco/" target="_blank" rel="noopener">Instagram ↗</a></div><div class="map"><iframe title="Mapa: Oficina O Homem do Saco" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Oficina%20O%20Homem%20do%20Saco%2C%20Largo%20do%20Carmo%2023%2C%20Lisboa&amp;output=embed"></iframe></div></div></div></div></section>
+<div class="g"><div class="hours reveal"><p class="lead">Ligue antes de passar, para confirmar se a oficina está aberta.</p></div><div class="reveal"><address><b>Largo do Carmo, 23</b>1200-092 Lisboa · Chiado</address><div class="actions"><a class="btn btn-b" href="tel:+351917965368">Ligar 917 965 368</a><a class="btn btn-l" href="https://www.instagram.com/oficinaohomemdosaco/" target="_blank" rel="noopener">Instagram <i class=ar></i></a></div><div class="map"><iframe title="Mapa: Oficina O Homem do Saco" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Oficina%20O%20Homem%20do%20Saco%2C%20Largo%20do%20Carmo%2023%2C%20Lisboa&amp;output=embed"></iframe></div></div></div></div></section>
 </main><footer><div class="wrap"><span>© 2026 Oficina O Homem do Saco · Largo do Carmo 23, Lisboa</span><span>Protótipo: fotografias ilustrativas</span></div></footer>
 <div class="callbar"><a class="c1" href="tel:+351917965368">Ligar</a><a href="#visitar">Oficina</a></div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="motion.js?v=6"></script>
+<script src="motion.js?v=7"></script>
 
 <script>
 document.querySelectorAll('[data-ink]').forEach(b => b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); document.getElementById('folha').classList.toggle('no-' + b.dataset.ink, !on); }));
+(() => { if (!window.MOTION) return;
+  // Signature: the sheet is printed in three passes, one ink at a time, once: yellow, red, blue
+  const from = { clipPath: 'inset(0% 0% 100% 0%)' }, to = { clipPath: 'inset(0% 0% 0% 0%)', duration: .7, ease: 'power2.inOut', clearProps: 'clipPath' };
+  gsap.timeline({ delay: .1 }).fromTo('.sun', from, { ...to }, 0).fromTo('.poster .r', from, { ...to }, .5).fromTo('.poster .b', from, { ...to }, 1.05);
+})();
 </script>
 </body>
 </html>
